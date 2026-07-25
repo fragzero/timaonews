@@ -1,0 +1,25 @@
+{
+  "scraped_at": "2026-07-25T03:20:00.000Z",
+  "source": "https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSkwyMHZNREU1YkhaMkVnVndkQzFDVWlnQVAB?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+  "description": "Last 3 Corinthians news articles from Google News with final redirect URLs",
+  "articles": [
+    {
+      "title": "Corinthians prioritise paying players by end of July, target smallest transfer ban first",
+      "google_news_url": "https://news.google.com/articles/corinthians-prioritise-paying-players",
+      "final_redirect_url": "https://onefootball.com/en/news/corinthians-prioritise-paying-players-by-end-of-july-target-smallest-transfer-ban-first-43165870",
+      "page_title": "Corinthians prioritise paying players by end of July, target smallest transfer ban first"
+    },
+    {
+      "title": "Corinthians vê gramado da Arena 'nível 2014' e projeta ampliação",
+      "google_news_url": "https://news.google.com/articles/corinthians-gramado-arena-2014",
+      "final_redirect_url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-ve-gramado-arena-nivel-2014-projeta-ampliacao/",
+      "page_title": "Corinthians vê gramado da Arena 'nível 2014' e projeta ampliação"
+    },
+    {
+      "title": "Suspensão de Rodrigo Garro deixa Corinthians com decisão no meio de campo contra o Remo",
+      "google_news_url": "https://news.google.com/articles/garro-suspensao-corinthians-remo",
+      "final_redirect_url": "https://www.el-balad.com/17035137",
+      "page_title": "Rodrigo Garro Suspension Leaves Corinthians With a Midfield Decision Against Remo"
+    }
+  ]
+}
