@@ -6,13 +6,16 @@
   "scripts": {
     "start": "node scrape.js",
     "post": "node post.js",
+    "post-mcp": "node post-mcp.js",
     "scrape-and-post": "node scrape.js && node post.js",
+    "scrape-and-post-mcp": "node scrape.js && node post-mcp.js",
     "install-browsers": "npx playwright install chromium"
   },
-  "keywords": ["corinthians", "timao", "news", "scraper", "playwright", "twitter", "x"],
+  "keywords": ["corinthians", "timao", "news", "scraper", "playwright", "twitter", "x", "mcp"],
   "author": "",
   "license": "MIT",
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
     "dotenv": "^16.4.0",
     "playwright": "^1.50.0",
     "twitter-api-v2": "^1.17.0"
