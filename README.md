@@ -97,15 +97,38 @@ npm run scrape-and-post
 #Corinthians #Timão #VaiCorinthians
 ```
 
+## Alternative: Official X MCP Server
+
+X provides an official MCP (Model Context Protocol) server that allows AI agents to interact with the X API directly. See the official docs: **https://docs.x.com/tools/mcp**
+
+The hosted server is available at `https://api.x.com/mcp` (protocol `2025-06-18`, serverInfo: `xmcp`). You can use it via the open-source [xurl MCP bridge](https://github.com/xdevplatform/xmcp), which handles OAuth and injects a fresh Bearer token on every call.
+
+### Using the X MCP with this project
+
+This project also includes `post-mcp.js` which uses the official X MCP server to post tweets:
+
+```bash
+npm run post-mcp
+```
+
+This approach uses the official `@xdevplatform/xmcp` package and is the recommended method by X for AI-agent integrations.
+
 ## Project Structure
 
 ```
 timaonews/
 ├── scrape.js           # News scraper (Google News → final URLs)
-├── post.js             # Twitter/X posting script
+├── post.js             # Twitter/X posting script (twitter-api-v2)
+├── post-mcp.js         # Twitter/X posting via official X MCP server
 ├── package.json        # Dependencies and scripts
 ├── .env.example        # Template for API credentials
 ├── .env                # Your actual credentials (git-ignored)
 ├── corinthians_news.json  # Scraped articles output
 └── post_log.json       # Posting results log
 ```
+
+## References
+
+- [X MCP Official Docs](https://docs.x.com/tools/mcp)
+- [xdevplatform/xmcp on GitHub](https://github.com/xdevplatform/xmcp)
+- [Twitter API v2 Documentation](https://developer.x.com/en/docs/twitter-api)
