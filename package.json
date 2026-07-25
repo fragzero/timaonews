@@ -1,16 +1,20 @@
 {
   "name": "timaonews",
   "version": "1.0.0",
-  "description": "Scrapes the latest Corinthians news from Google News and extracts final redirect URLs",
+  "description": "Scrapes the latest Corinthians news from Google News and posts to @timaonews on Twitter/X",
   "main": "scrape.js",
   "scripts": {
     "start": "node scrape.js",
+    "post": "node post.js",
+    "scrape-and-post": "node scrape.js && node post.js",
     "install-browsers": "npx playwright install chromium"
   },
-  "keywords": ["corinthians", "timao", "news", "scraper", "playwright"],
+  "keywords": ["corinthians", "timao", "news", "scraper", "playwright", "twitter", "x"],
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "playwright": "^1.50.0"
+    "dotenv": "^16.4.0",
+    "playwright": "^1.50.0",
+    "twitter-api-v2": "^1.17.0"
   }
 }
